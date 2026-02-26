@@ -1,0 +1,188 @@
+
+:root {
+    --primary-color: #1B4332;
+    --secondary-color: #2D6A4F;
+    --accent-color: #95D5B2;
+    --light-color: #F1FAEE;
+    --dark-color: #081C15;
+
+    --title-font: 'Playfair Display', serif;
+    --body-font: 'Inter', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--body-font);
+    background: var(--light-color);
+}
+
+.hero {
+  position: relative;
+    text-align: center;
+    padding: 6rem 2rem;
+    background-image: url("../img/bidiversidad2.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+.hero h1 {
+    font-family: var(--title-font);
+    font-size: 3rem;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 1.5rem;
+    padding: 3rem;
+}
+
+.lookbook {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 1rem;
+}
+
+.card {
+    height: 300px;
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: flex-end;
+    transition: transform 0.4s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.overlay {
+    width: 100%;
+    padding: 1rem;
+    background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+    color: white;
+    font-family: var(--title-font);
+}
+
+.jaguar {
+    grid-column: 1 / span 3;
+    background-image: url("../img/leopardo.jpeg");
+}
+
+.condor {
+    grid-column: 4 / span 3;
+    background-image: url("../img/condor2.jpeg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: #000; 
+}
+
+.delfin {
+    grid-column: 2 / span 3;
+    grid-row: 2;
+    background-image: url("../img/delfin\ \(1\).jpeg");
+}
+
+.info-panel {
+    grid-column: 5 / span 2;
+    grid-row: 2;
+    background: #fffdf5; 
+    color: #333;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+    border-left: 6px solid #d4a373; 
+    font-family: var(--body-font);
+}
+
+footer {
+    width: 100%;
+    padding: 4rem 2rem;
+    margin-top: 3rem;
+    text-align: center;
+    color: white;
+
+    background-image: url("../img/colombia.1.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+.footer::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+}
+
+footer p {
+    position: relative;
+    font-size: 1.2rem;
+}
+
+
+
+
+
+@media (max-width: 992px) {
+
+    .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .lookbook {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .info-panel {
+        grid-column: 1 / -1;
+        grid-row: auto;
+        margin-top: 1rem;
+    }
+
+    .card {
+        grid-column: auto !important;
+        grid-row: auto !important;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .hero {
+        padding: 4rem 1rem;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .grid-container {
+        grid-template-columns: 1fr;
+        padding: 1.5rem;
+    }
+
+    .lookbook {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        height: 250px;
+    }
+
+    .info-panel {
+        grid-column: 1;
+        grid-row: auto;
+    }
+}

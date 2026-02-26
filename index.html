@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Animales de Colombia</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<header class="hero">
+    <h1>Colombia animals</h1>
+    <p>Un homenaje visual a la biodiversidad colombiana</p>
+</header>
+
+<main class="grid-container">
+
+<section class="lookbook">
+
+<article class="card jaguar">
+    <div class="overlay">
+        <h3>Jaguar</h3>
+    </div>
+</article>
+
+<article class="card condor">
+    <div class="overlay">
+        <h3>Cóndor de los Andes</h3>
+    </div>
+</article>
+
+<article class="card delfin">
+    <div class="overlay">
+        <h3>Delfín Rosado</h3>
+    </div>
+</article>
+
+<aside class="info-panel">
+    <h2>Historia</h2>
+    <p id="animal-info">
+        Selecciona una imagen para conocer su historia.
+    </p>
+</aside>
+
+</section>
+
+</main>
+
+<footer>
+
+    <p>Proyecto Académico - Sena </p>
+    
+</footer>
+
+<script>
+const info = document.getElementById("animal-info");
+
+document.querySelector(".jaguar").addEventListener("click", () => {
+    info.textContent = "El Jaguar es el felino más grande de América. En Colombia habita en la Amazonía, Orinoquía y bosques tropicales. Es símbolo de poder y equilibrio ecológico.";
+});
+
+document.querySelector(".condor").addEventListener("click", () => {
+    info.textContent = "El Cóndor de los Andes es una de las aves voladoras más grandes del mundo. Representa libertad y es símbolo nacional en varios países andinos.";
+});
+
+document.querySelector(".delfin").addEventListener("click", () => {
+    info.textContent = "El Delfín Rosado del Amazonas vive en los ríos colombianos. Es una especie única conocida por su color rosado y su importancia cultural en comunidades indígenas.";
+});
+</script>
+
+</body>
+</html>
